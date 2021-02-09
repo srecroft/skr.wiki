@@ -1,1 +1,1 @@
-``Sean Recroft | 37 Langsford Street, Gloucester, MA 01930 | srecroft@gmail.com
+<b>Sean Recroft | 37 Langsford Street, Gloucester, MA 01930 </b>| srecroft@gmail.com
